@@ -3287,6 +3287,277 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ST7735_display"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 -1.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ST7735_display"
+			(at 0 1.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ST7735"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "ST7735_display_0_1"
+			(rectangle
+				(start -17.78 -17.78)
+				(end 33.02 17.78)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "ST7735_display_1_1"
+			(pin power_in line
+				(at -10.16 17.78 180)
+				(length 7.62)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 12.7 180)
+				(length 7.62)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 7.62 180)
+				(length 7.62)
+				(name "CS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "CS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 2.54 180)
+				(length 7.62)
+				(name "RST"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "RST"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -2.54 180)
+				(length 7.62)
+				(name "A0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -7.62 180)
+				(length 7.62)
+				(name "SDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -12.7 180)
+				(length 7.62)
+				(name "SCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 -17.78 180)
+				(length 7.62)
+				(name "LED"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "LED"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 20.32 7.62 0)
+				(length 12.7)
+				(name "SD_CS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SD_CS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 20.32 2.54 0)
+				(length 12.7)
+				(name "SD_MOSI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SD_MOSI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 20.32 -2.54 0)
+				(length 12.7)
+				(name "SD_MISO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SD_MISO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 20.32 -7.62 0)
+				(length 12.7)
+				(name "SD_SCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SD_SCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(junction
 		(at 76.2 127)
@@ -3341,18 +3612,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b216ca92-8a52-4e34-ba0b-cb8b8ebd18a7")
-	)
-	(junction
-		(at 228.6 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c5112cdc-937e-4f4b-8f93-bbcce0cf9390")
-	)
-	(junction
-		(at 76.2 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d1f6909e-5574-484a-a0f6-9c07419ea36b")
 	)
 	(junction
 		(at 71.12 246.38)
@@ -3444,26 +3703,26 @@
 		(at 228.6 139.7)
 		(uuid "fd493120-3a82-45f1-8711-428a07ee14f2")
 	)
-	(wire
-		(pts
-			(xy 96.52 317.5) (xy 119.38 317.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "003f81a4-23a5-4807-8689-6dac4fb24591")
-	)
-	(wire
-		(pts
-			(xy 116.84 195.58) (xy 111.76 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00793aff-6c86-4489-b84c-230ae03fae48")
-	)
+	(no_connect
+	(at 111.76 226.06)
+	(uuid "d5e40fe2-9488-45ab-bcc4-312b7585bfc2")
+)
+	(no_connect
+	(at 111.76 228.6)
+	(uuid "78635644-00d8-4272-a8fc-14edbf4afedc")
+)
+	(no_connect
+	(at 111.76 231.14)
+	(uuid "6b8928b6-42db-406d-8269-23156719788e")
+)
+	(no_connect
+	(at 111.76 233.68)
+	(uuid "7f3c7a9a-f53e-40dd-b801-cdb856d2747c")
+)
+	(no_connect
+	(at 111.76 236.22)
+	(uuid "de555f79-66f7-4abe-ab1e-a84958fdfe29")
+)
 	(wire
 		(pts
 			(xy 114.3 149.86) (xy 109.22 149.86)
@@ -3473,16 +3732,6 @@
 			(type default)
 		)
 		(uuid "014a747e-fbf0-4246-a383-38f6a489a7be")
-	)
-	(wire
-		(pts
-			(xy 99.06 71.12) (xy 91.44 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0319bde8-6cf8-4d3c-8942-d12612a272e8")
 	)
 	(wire
 		(pts
@@ -3523,6 +3772,16 @@
 			(type default)
 		)
 		(uuid "088c5c9b-136b-4a08-a172-dbc852abf975")
+	)
+	(wire
+		(pts
+			(xy 96.52 302.26) (xy 114.3 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "092326fb-0d9f-4cc6-a1f9-26dc0397db48")
 	)
 	(wire
 		(pts
@@ -3836,16 +4095,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 162.56) (xy 228.6 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "381b6008-4b26-4f0c-b169-d6cc2872c438")
-	)
-	(wire
-		(pts
 			(xy 114.3 160.02) (xy 109.22 160.02)
 		)
 		(stroke
@@ -3866,16 +4115,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 66.04) (xy 91.44 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4103e7a7-ad0d-4217-ac22-5f9e9521219d")
-	)
-	(wire
-		(pts
 			(xy 114.3 119.38) (xy 109.22 119.38)
 		)
 		(stroke
@@ -3893,16 +4132,6 @@
 			(type default)
 		)
 		(uuid "442570c3-c86c-4b40-b1a1-aecfdc9eeb37")
-	)
-	(wire
-		(pts
-			(xy 81.28 139.7) (xy 76.2 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "447a82b2-4fff-4160-b337-c1c831ff0a58")
 	)
 	(wire
 		(pts
@@ -4086,6 +4315,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 317.5) (xy 116.84 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "579f1469-7c3d-49ba-9e1d-a7c3bd14d53b")
+	)
+	(wire
+		(pts
 			(xy 66.04 134.62) (xy 66.04 157.48)
 		)
 		(stroke
@@ -4196,16 +4435,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 312.42) (xy 119.38 312.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64fb617e-d902-402a-8af2-c0f7b2399788")
-	)
-	(wire
-		(pts
 			(xy 271.78 152.4) (xy 281.94 152.4)
 		)
 		(stroke
@@ -4213,6 +4442,16 @@
 			(type default)
 		)
 		(uuid "6726cb15-75db-44c1-893a-a698711086e0")
+	)
+	(wire
+		(pts
+			(xy 66.04 312.42) (xy 53.34 312.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "675ab1b6-260f-49a3-a067-b54aa91bd503")
 	)
 	(wire
 		(pts
@@ -4276,13 +4515,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 312.42) (xy 48.26 312.42)
+			(xy 271.78 175.26) (xy 276.86 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "715de7e7-4cb7-495b-b1eb-9e5b82642289")
+		(uuid "7461ab77-762e-447d-96d7-462d99bb0d9d")
 	)
 	(wire
 		(pts
@@ -4406,16 +4645,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 68.58) (xy 91.44 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9095a651-a0a7-48dd-9061-c5e174080d95")
-	)
-	(wire
-		(pts
 			(xy 63.5 233.68) (xy 63.5 210.82)
 		)
 		(stroke
@@ -4486,16 +4715,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 193.04) (xy 111.76 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98e80b88-b880-4e6f-83f3-fbb25def657d")
-	)
-	(wire
-		(pts
 			(xy 414.02 170.18) (xy 424.18 170.18)
 		)
 		(stroke
@@ -4533,16 +4752,6 @@
 			(type default)
 		)
 		(uuid "9bd0c1f3-3ec5-473a-b502-de0082aa07b6")
-	)
-	(wire
-		(pts
-			(xy 281.94 175.26) (xy 271.78 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c5cda09-8ea7-445d-9549-a34597829079")
 	)
 	(wire
 		(pts
@@ -4633,16 +4842,6 @@
 			(type default)
 		)
 		(uuid "af4d31d5-f6b1-4512-90dd-31271f27cdbc")
-	)
-	(wire
-		(pts
-			(xy 294.64 162.56) (xy 271.78 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0cb98ff-411f-4287-b9a4-6cf728891f8c")
 	)
 	(wire
 		(pts
@@ -4806,6 +5005,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 162.56) (xy 281.94 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca7a520b-fa12-4620-bc32-06a0e1fa4691")
+	)
+	(wire
+		(pts
 			(xy 119.38 198.12) (xy 111.76 198.12)
 		)
 		(stroke
@@ -4876,13 +5085,13 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 302.26) (xy 121.92 302.26)
+			(xy 96.52 312.42) (xy 114.3 312.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d79aee5c-cf1d-4a58-953e-7359cd93c13f")
+		(uuid "d6747120-0fd1-4acb-b451-c54c402dfb36")
 	)
 	(wire
 		(pts
@@ -4923,16 +5132,6 @@
 			(type default)
 		)
 		(uuid "e1205818-8fc0-4f25-9387-0f307da52763")
-	)
-	(wire
-		(pts
-			(xy 99.06 73.66) (xy 91.44 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e25f13b6-beff-4e57-bde4-718d80990d9c")
 	)
 	(wire
 		(pts
@@ -5026,6 +5225,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 307.34) (xy 114.3 307.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f28f6b46-e5d9-4f7d-b0cf-d2c28bb5c676")
+	)
+	(wire
+		(pts
 			(xy 63.5 241.3) (xy 63.5 246.38)
 		)
 		(stroke
@@ -5053,16 +5262,6 @@
 			(type default)
 		)
 		(uuid "fb05625a-b0f5-47a6-aa9c-8e9e1e49361b")
-	)
-	(wire
-		(pts
-			(xy 96.52 307.34) (xy 121.92 307.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb26ba59-5900-4356-bdb6-3bdbd8f95437")
 	)
 	(wire
 		(pts
@@ -6380,80 +6579,6 @@
 			(project "keyboard_for_me"
 				(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0"
 					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "keyboard_for_me-altium-import:+5_BAR")
-		(at 58.42 157.48 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "12378599-318f-4406-837a-01271508703e")
-		(property "Reference" "#PWR0403"
-			(at 58.42 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5"
-			(at 58.42 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 58.42 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "8e5afdcd-c9ce-423d-a65d-bcb9f29a01fa")
-		)
-		(instances
-			(project "keyboard_for_me"
-				(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0"
-					(reference "#PWR0403")
 					(unit 1)
 				)
 			)
@@ -8980,117 +9105,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ST7735:root_0_ST7735_ST7735.SchLib")
-		(at 76.2 309.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5e41eed4-5ffb-4ddd-9a4f-793bc801d817")
-		(property "Reference" "U8"
-			(at 66.04 279.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "ST7735"
-			(at 66.04 332.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "ST7735"
-			(at 76.2 309.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 309.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 309.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "RST"
-			(uuid "1089b0fc-a735-48b1-b787-82d0911f7e37")
-		)
-		(pin "CS"
-			(uuid "4daa8869-30f4-4f76-a25d-0d678e015ea6")
-		)
-		(pin "SCK"
-			(uuid "f9abb20b-c70c-4715-a466-566b7b7c3191")
-		)
-		(pin "A0"
-			(uuid "302040ea-2341-4d10-8343-3a0de5654219")
-		)
-		(pin "SD_CS"
-			(uuid "0c386c73-f55c-4f23-89b8-3613a6080d46")
-		)
-		(pin "LED"
-			(uuid "06d8317a-9acc-4ad2-aecc-60729bf61ed7")
-		)
-		(pin "VCC"
-			(uuid "2d3e42ff-8ba9-47aa-aeb3-5a43a89a39b7")
-		)
-		(pin "SD_MISO"
-			(uuid "ddc49657-90e7-40f4-96dc-149ddf6861f0")
-		)
-		(pin "SDA"
-			(uuid "6a1b48ef-17ff-4c9a-9201-dcdedd3cfdf7")
-		)
-		(pin "SD_SCK"
-			(uuid "2bd40d33-22fe-4dd5-9e17-fb11bc39d71c")
-		)
-		(pin "GND"
-			(uuid "9e862418-596e-4f60-863a-ee071e900cc4")
-		)
-		(pin "SD_MOSI"
-			(uuid "339183c7-31a8-406e-ac8d-b50972e012e0")
-		)
-		(instances
-			(project "keyboard_for_me"
-				(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0"
-					(reference "U8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Headers:root_0_CON_HEADER_1X8_M_00_Headers.IntLib")
 		(at 83.82 63.5 0)
 		(unit 1)
@@ -9558,6 +9572,81 @@
 			(project "keyboard_for_me"
 				(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0"
 					(reference "#PWR0402")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "keyboard_for_me-altium-import:3V3_BAR")
+		(at 63.5 210.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "69541d4f-3867-49b2-8807-05ccda04e1a9")
+		(property "Reference" "#PWR0406"
+			(at 63.5 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 63.5 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 63.5 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "cc8993d1-cf3e-433d-b369-edd91c35b797")
+		)
+		(instances
+			(project "keyboard_for_me"
+				(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0"
+					(reference "#PWR0406")
 					(unit 1)
 				)
 			)
@@ -11120,6 +11209,81 @@
 	)
 	(symbol
 		(lib_id "keyboard_for_me-altium-import:3V3_BAR")
+		(at 58.42 157.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c5862759-28ba-4123-9676-2b4e310132f3")
+		(property "Reference" "#PWR0403"
+			(at 58.42 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 58.42 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "6fc244a0-ed9b-4508-8830-907094611fa3")
+		)
+		(instances
+			(project "keyboard_for_me"
+				(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0"
+					(reference "#PWR0403")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "keyboard_for_me-altium-import:3V3_BAR")
 		(at 43.18 129.54 180)
 		(unit 1)
 		(body_style 1)
@@ -11187,80 +11351,6 @@
 			(project "keyboard_for_me"
 				(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0"
 					(reference "#PWR0397")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "keyboard_for_me-altium-import:+5_BAR")
-		(at 63.5 210.82 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d738128e-f6cc-46e1-8a8e-ea3a3777f647")
-		(property "Reference" "#PWR0406"
-			(at 63.5 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5"
-			(at 63.5 207.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 63.5 210.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 210.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 210.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "9caed83c-786b-439b-a872-3a2e13aa6b39")
-		)
-		(instances
-			(project "keyboard_for_me"
-				(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0"
-					(reference "#PWR0406")
 					(unit 1)
 				)
 			)
@@ -12366,6 +12456,101 @@
 			)
 		)
 	)
+	(symbol
+	(lib_name "ST7735_display")
+	(lib_id "keyboard_for_me-altium-import:ST7735_display")
+	(at 76.2 309.88 0)
+	(unit 1)
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(dnp no)
+	(uuid "ac73429f-3f89-42af-8643-8d12ade77bb3")
+	(property "Reference" "U8"
+		(at 76.2 306.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "ST7735"
+		(at 76.2 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 76.2 309.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(hide yes)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 76.2 309.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(hide yes)
+		)
+	)
+	(pin "A0"
+	(uuid "0a4ac4c8-a5f7-49da-a442-737c966314e4")
+)
+	(pin "CS"
+	(uuid "9acfc142-e44f-4898-9752-cb8f28c4a0e9")
+)
+	(pin "GND"
+	(uuid "a0dadd56-10a9-4031-81f3-a48a49a4761c")
+)
+	(pin "LED"
+	(uuid "949fe903-3762-4481-b966-16020391fa8b")
+)
+	(pin "RST"
+	(uuid "3e9dd0c1-5929-4f73-af74-296a7f279394")
+)
+	(pin "SCK"
+	(uuid "d8c1c0c7-5991-4580-9c52-f6056e4e8ec3")
+)
+	(pin "SDA"
+	(uuid "458c6198-da76-4834-84dd-5e7ed29dddc5")
+)
+	(pin "SD_CS"
+	(uuid "ece318cb-42a8-4f01-9260-04076ab0fd5e")
+)
+	(pin "SD_MISO"
+	(uuid "65851103-139d-496a-8931-871199e510c8")
+)
+	(pin "SD_MOSI"
+	(uuid "936f9ff8-da52-42d4-9be4-cc987e5b7393")
+)
+	(pin "SD_SCK"
+	(uuid "4b649432-049e-4183-a21d-b575244a82f8")
+)
+	(pin "VCC"
+	(uuid "5e02f118-c6c5-4ad5-8ee1-dd0f0aacfc87")
+)
+	(instances
+		(project "keyboard_for_me"
+			(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0"
+				(reference "U8")
+				(unit 1)
+			)
+		)
+		(project "keyboard_for_me"
+			(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0"
+				(reference "U8")
+				(unit 1)
+			)
+		)
+	)
+)
 	(sheet
 		(at 424.18 121.92)
 		(size 38.1 76.2)

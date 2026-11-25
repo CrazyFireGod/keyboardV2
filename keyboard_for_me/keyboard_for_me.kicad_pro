@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.3,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -69,8 +69,23 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
+      "drc_exclusions": [
+        [
+          "unconnected_items|295165850|42265600|F.Cu|4|025f9c67-90b4-49be-9892-4c38816958a7|6ebf179b-f9df-44cf-a8d8-a68013e82b39",
+          ""
+        ],
+        [
+          "unconnected_items|303314100|37084000|F.Cu|4|194a5781-fa17-4d6b-949e-30eac16e6a2e|e6a60cf1-9985-42de-9427-a54e7e5754eb",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -206,7 +221,13 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2,
+        0.25,
+        0.5,
+        1.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +254,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -500,7 +526,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.19,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -509,7 +535,7 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
+        "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
@@ -521,14 +547,13 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "All Nets",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
@@ -684,17 +709,13 @@
         "uuid": "753a9bd1-e4f5-499e-bbb8-a82699f8aaa4"
       }
     ],
-    "used_designators": "!!1,!!§1-2,#PWR1-417,$$1-2,)°)1-2,*1,*µ1-2,+=}1-2,/:/1-2,01,11,21,31,41,51,61,71,81,91,;.1-2,<>1-2,ALtGR1-2,ArrowUP1-2,Backspace1-2,CTRL1,CTRL3,ESC1-2,Enter1-2,Inser1-2,LCK1-2,NOMIC1-2,OPtions1-2,PAUSE1-2,PRTSCREEN1-2,PgStart1-2,PgUp1-2,RGB1-2,SCROLLLCK1-2,SHIFT1-2,SQRT1,SQRT²1-2,Space1-2,TAB1-2,^^1-2,a1-2,alt1-2,arowleft1-2,arrowdown1-2,arrowright1-2,b1-2,c32-33,d99-100,e1-2,f17-18,g1-2,h3-4,i1-2,jj1-2,k1-2,l1-2,m1-2,n1-2,o1-2,p1-2,pgDown1-2,pgEnd1-2,q1-2,r14-15,s1-2,shiftB1-2,suppr1-2,t1-2,u1-2,v1-2,w1-2,win1-2,x1-2,y1-2,z1-2,ùù%1-2",
+    "used_designators": "!!1,!!§1-2,#PWR1-417,$$1-2,)°)1-2,*1,*µ1-2,+=}1-2,/:/1-2,01,011,11,111,21,211,31,311,41,411,51,511,61,611,71,711,81,811,91,911,;.1-2,<>1-2,ALtGR1-2,ArrowUP1-2,Backspace1-2,CTRL1,CTRL3,ESC1-2,Enter1-2,Inser1-2,LCK1-2,NOMIC1-2,OPtions1-2,PAUSE1-2,PRTSCREEN1-2,PgDown1,PgStart1-2,PgUp1-2,RGB1-2,SCROLLLCK1-2,SHIFT1-2,SQRT1,SQRT²1-2,Space1-2,TAB1-2,^^1-2,a1-2,alt1-2,arowleft1-2,arrowdown1-2,arrowright1-2,b1-2,c32-33,d99-100,e1-2,f17-18,g1-2,h3-4,i1-2,jj1-2,k1-2,l1-2,m1-2,n1-2,o1-2,p1-2,pgDown1-2,pgEnd1-2,q1-2,r14-15,rgb1,s1-2,shiftB1-2,sqrt1,sqrt²1,suppr1-2,t1-2,u1-2,v1-2,w1-2,win1-2,x1-2,y1-2,z1-2,ùù%1-2",
     "variants": []
   },
   "sheets": [
     [
       "b53e2a84-447f-49ab-a011-3f27f4caa2ef",
       "U_Keys"
-    ],
-    [
-      "fd0d1c4d-1f7e-4bcd-9f32-e2e78a2d2f07",
-      ""
     ],
     [
       "18799788-39f9-46d6-8cca-87cf3ebac5f0",
