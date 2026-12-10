@@ -23080,7 +23080,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 32.512 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -24182,7 +24182,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 32.512 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -24585,7 +24585,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 601.472 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -25750,7 +25750,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 357.632 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -30246,7 +30246,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 156.972 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -31757,7 +31757,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 357.632 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -34493,7 +34493,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 482.092 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -35659,7 +35659,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 32.512 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -36898,7 +36898,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 319.532 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -37516,7 +37516,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 644.652 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -37693,7 +37693,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 438.912 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -37870,7 +37870,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 644.652 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -38228,7 +38228,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Resistor"
+		(property "Value" "10k"
 			(at 237.998 436.372 0)
 			(hide yes)
 			(show_name no)
@@ -38994,7 +38994,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 482.092 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -39171,7 +39171,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 720.852 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -39348,7 +39348,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "10nF"
 			(at 180.594 393.192 0)
 			(hide yes)
 			(show_name no)
@@ -42125,7 +42125,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 319.532 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -42676,7 +42676,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "10nF"
 			(at 167.894 466.852 0)
 			(hide yes)
 			(show_name no)
@@ -42853,7 +42853,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 682.752 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -43030,7 +43030,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "10nF"
 			(at 180.594 446.532 0)
 			(hide yes)
 			(show_name no)
@@ -43313,7 +43313,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 195.072 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -44037,7 +44037,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 482.092 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -44214,7 +44214,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 75.692 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -44391,7 +44391,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 75.692 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -45401,7 +45401,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 644.652 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -46746,7 +46746,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 319.532 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -46997,7 +46997,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 156.972 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -47248,7 +47248,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 601.472 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -47425,7 +47425,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 720.852 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -47898,7 +47898,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 438.912 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -48156,7 +48156,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 644.652 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -48333,7 +48333,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 75.692 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -49163,7 +49163,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 357.632 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -49596,7 +49596,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 682.752 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -50941,7 +50941,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 601.472 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -51781,7 +51781,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 563.372 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -52064,7 +52064,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 400.812 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -52528,7 +52528,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 520.192 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -52885,7 +52885,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 682.752 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -53651,7 +53651,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "10nF"
 			(at 167.894 413.512 0)
 			(hide yes)
 			(show_name no)
@@ -55656,7 +55656,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 113.792 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -59391,7 +59391,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 75.692 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -60662,7 +60662,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 357.632 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -62230,7 +62230,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 75.692 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -62996,7 +62996,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 238.252 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -65701,7 +65701,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 195.072 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -66319,7 +66319,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Resistor"
+		(property "Value" "10k"
 			(at 169.418 403.352 0)
 			(hide yes)
 			(show_name no)
@@ -67526,7 +67526,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Resistor"
+		(property "Value" "10k"
 			(at 182.118 383.032 0)
 			(hide yes)
 			(show_name no)
@@ -68832,7 +68832,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 438.912 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -69263,7 +69263,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 276.352 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -69440,7 +69440,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 113.792 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -70238,7 +70238,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 720.852 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -70415,7 +70415,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 482.092 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -71100,7 +71100,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 276.352 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -71718,7 +71718,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 276.352 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -71895,7 +71895,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 644.652 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -72294,7 +72294,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 32.512 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -72577,7 +72577,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 400.812 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -73343,7 +73343,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 32.512 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -74900,7 +74900,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 563.372 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -76541,7 +76541,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 400.812 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -76898,7 +76898,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 238.252 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -77075,7 +77075,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 195.072 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -77252,7 +77252,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 276.352 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -78045,7 +78045,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 113.792 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -79216,7 +79216,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 75.692 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -80889,7 +80889,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 438.912 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -81066,7 +81066,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 238.252 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -81645,7 +81645,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 482.092 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -82852,7 +82852,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 156.972 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -83029,7 +83029,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 113.792 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -84384,7 +84384,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 195.072 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -85076,7 +85076,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 357.632 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -85874,7 +85874,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 276.352 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -86199,7 +86199,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 400.812 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -86817,7 +86817,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 238.252 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -87216,7 +87216,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 156.972 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -88162,7 +88162,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 156.972 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -88339,7 +88339,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 601.472 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -89024,7 +89024,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 438.912 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -89716,7 +89716,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 520.192 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -91171,7 +91171,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Resistor"
+		(property "Value" "10k"
 			(at 240.538 383.032 0)
 			(hide yes)
 			(show_name no)
@@ -91454,7 +91454,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 438.912 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -93489,7 +93489,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 319.532 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -93879,7 +93879,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 195.072 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -94497,7 +94497,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 720.852 292.354 0)
 			(hide yes)
 			(show_name no)
@@ -94822,7 +94822,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 520.192 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -95359,7 +95359,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 400.812 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -95977,7 +95977,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 113.792 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -96595,7 +96595,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 319.532 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -97435,7 +97435,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 720.852 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -98201,7 +98201,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 400.812 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -99149,7 +99149,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 357.632 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -100021,7 +100021,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 482.092 185.674 0)
 			(hide yes)
 			(show_name no)
@@ -100198,7 +100198,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 113.792 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -100375,7 +100375,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Resistor"
+		(property "Value" "10k"
 			(at 169.418 456.692 0)
 			(hide yes)
 			(show_name no)
@@ -103127,7 +103127,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 520.192 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -103378,7 +103378,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 238.252 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -103703,7 +103703,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Resistor"
+		(property "Value" "10k"
 			(at 182.118 436.372 0)
 			(hide yes)
 			(show_name no)
@@ -103880,7 +103880,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 563.372 223.774 0)
 			(hide yes)
 			(show_name no)
@@ -104057,7 +104057,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 682.752 325.374 0)
 			(hide yes)
 			(show_name no)
@@ -104308,7 +104308,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 156.972 259.334 0)
 			(hide yes)
 			(show_name no)
@@ -106429,7 +106429,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Capacitor"
+		(property "Value" "100nF"
 			(at 520.192 223.774 0)
 			(hide yes)
 			(show_name no)

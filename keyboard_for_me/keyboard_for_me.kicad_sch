@@ -58,6 +58,60 @@
 			(value "ST7735")
 			(footprint "")
 		)
+		(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0/7de76bd1-b1e7-40fb-8d55-07fce9790c99"
+			(reference "R1")
+			(unit 1)
+			(value "4.7k")
+			(footprint "RESC2012[0805]M")
+		)
+		(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0/e70704bd-e6f2-4ef2-bcab-4856ca62bfad"
+			(reference "R10")
+			(unit 1)
+			(value "4.7k")
+			(footprint "RESC2012[0805]M")
+		)
+		(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0/8b2125a8-00f8-4621-a2bc-7a5286126178"
+			(reference "R2")
+			(unit 1)
+			(value "10k")
+			(footprint "RESC2012[0805]M")
+		)
+		(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0/5485fd04-b8cb-4a5d-bbfc-451a4927859a"
+			(reference "R3")
+			(unit 1)
+			(value "10k")
+			(footprint "RESC2012[0805]M")
+		)
+		(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0/dfa7ff10-e47e-469b-b089-cd36fdb0d52a"
+			(reference "R11")
+			(unit 1)
+			(value "1k")
+			(footprint "RESC2012[0805]M")
+		)
+		(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0/3d622067-fe98-4153-8f69-390692133001"
+			(reference "R12")
+			(unit 1)
+			(value "1k")
+			(footprint "RESC2012[0805]M")
+		)
+		(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0/4cd2ae48-fbe5-457f-8444-1a149d83b211"
+			(reference "R13")
+			(unit 1)
+			(value "1k")
+			(footprint "RESC2012[0805]M")
+		)
+		(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0/3281acc4-c22d-41da-8d2a-a10a6dfe4871"
+			(reference "C5")
+			(unit 1)
+			(value "100nF")
+			(footprint "CAPC3216[1206]M")
+		)
+		(path "/753a9bd1-e4f5-499e-bbb8-a82699f8aaa4/18799788-39f9-46d6-8cca-87cf3ebac5f0/013ff94e-250e-4d46-bcf9-e335b303ac20"
+			(reference "C6")
+			(unit 1)
+			(value "100nF")
+			(footprint "CAPC3216[1206]M")
+		)
 )
 	(sheet_instances
 		(path "/"
