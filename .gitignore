@@ -4,3 +4,6 @@
 fp-info-cache
 *.kicad_prl
 _autosave-*
+
+# KiCad lock files (created while a project is open)
+~*.lck
